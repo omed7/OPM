@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1b92932",
-    "generated_at": "2026-11-28T15:23:17Z"
+    "version": "f5bf803",
+    "generated_at": "2026-11-28T22:05:00Z"
   },
   "leagues": [
     {
@@ -187,13 +187,13 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "VfL Bochum 1848",
-          "away_team": "Darmstadt 98",
+          "home_team": "FC Heidenheim",
+          "away_team": "N\u00fcrnberg",
           "date": "2026-11-27",
-          "home_goals": 2,
-          "away_goals": 0,
-          "home_xg": 1.5,
-          "away_xg": 0.85,
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 2.62,
+          "away_xg": 1.1,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -204,13 +204,13 @@
           "kickoff_at": "2026-11-27T17:30:00Z"
         },
         {
-          "home_team": "FC Heidenheim",
-          "away_team": "N\u00fcrnberg",
+          "home_team": "VfL Bochum 1848",
+          "away_team": "Darmstadt 98",
           "date": "2026-11-27",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 2.62,
-          "away_xg": 1.1,
+          "home_goals": 2,
+          "away_goals": 0,
+          "home_xg": 1.5,
+          "away_xg": 0.85,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -344,13 +344,13 @@
           "kickoff_at": "2026-11-27T19:00:00Z"
         },
         {
-          "home_team": "NAC Breda",
-          "away_team": "FC Den Bosch",
+          "home_team": "MVV Maastricht",
+          "away_team": "Jong PSV",
           "date": "2026-11-27",
-          "home_goals": 6,
+          "home_goals": 3,
           "away_goals": 2,
-          "home_xg": 3.68,
-          "away_xg": 1.04,
+          "home_xg": 2.7,
+          "away_xg": 1.16,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -361,13 +361,13 @@
           "kickoff_at": "2026-11-27T19:00:00Z"
         },
         {
-          "home_team": "MVV Maastricht",
-          "away_team": "Jong PSV",
+          "home_team": "NAC Breda",
+          "away_team": "FC Den Bosch",
           "date": "2026-11-27",
-          "home_goals": 3,
+          "home_goals": 6,
           "away_goals": 2,
-          "home_xg": 2.7,
-          "away_xg": 1.16,
+          "home_xg": 3.68,
+          "away_xg": 1.04,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -477,23 +477,6 @@
           "kickoff_at": "2026-11-27T17:30:00Z"
         },
         {
-          "home_team": "Al-Qadsiah",
-          "away_team": "Al-Fayha",
-          "date": "2026-11-27",
-          "home_goals": 2,
-          "away_goals": 0,
-          "home_xg": 1.76,
-          "away_xg": 0.79,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-27T14:20:00Z"
-        },
-        {
           "home_team": "Al Kholood",
           "away_team": "Al Khaleej",
           "date": "2026-11-27",
@@ -509,6 +492,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-27T12:15:00Z"
+        },
+        {
+          "home_team": "Al-Qadsiah",
+          "away_team": "Al-Fayha",
+          "date": "2026-11-27",
+          "home_goals": 2,
+          "away_goals": 0,
+          "home_xg": 1.76,
+          "away_xg": 0.79,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-27T14:20:00Z"
         }
       ]
     },
