@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "meta": {
-    "version": "65e5ecb",
-    "generated_at": "2026-11-27T23:17:42Z"
+    "version": "1b92932",
+    "generated_at": "2026-11-28T15:23:17Z"
   },
   "leagues": [
     {
@@ -16,54 +16,54 @@
           "teams": [
             {
               "name": "Darmstadt 98",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -2.87125,
-                    "average": -0.319027777778,
-                    "eligible_matches": 9
+                    "total": -3.36125,
+                    "average": -0.336125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -2.26,
-                    "average": -0.251111111111,
-                    "eligible_matches": 9
+                    "total": -3.26,
+                    "average": -0.326,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -2.565625,
-                    "average": -0.285069444444
+                    "total": -3.310625,
+                    "average": -0.3310625
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.94,
-                    "average": -0.104444444444,
-                    "eligible_matches": 9
+                    "total": -1.36,
+                    "average": -0.136,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.0,
-                    "average": -0.111111111111,
-                    "eligible_matches": 9
+                    "total": -2.25,
+                    "average": -0.225,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.97,
-                    "average": -0.107777777778
+                    "total": -1.805,
+                    "average": -0.1805
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -1.93125,
-                    "average": -0.214583333333,
-                    "eligible_matches": 9
+                    "total": -2.00125,
+                    "average": -0.200125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.26,
-                    "average": -0.14,
-                    "eligible_matches": 9
+                    "total": -1.01,
+                    "average": -0.101,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.595625,
-                    "average": -0.177291666667
+                    "total": -1.505625,
+                    "average": -0.1505625
                   }
                 }
               }
@@ -286,54 +286,54 @@
             },
             {
               "name": "FC Heidenheim",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.78625,
-                    "average": -0.087361111111,
-                    "eligible_matches": 9
+                    "total": -0.54125,
+                    "average": -0.054125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -3.13,
-                    "average": -0.347777777778,
-                    "eligible_matches": 9
+                    "total": -2.13,
+                    "average": -0.213,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.958125,
-                    "average": -0.217569444444
+                    "total": -1.335625,
+                    "average": -0.1335625
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.29875,
-                    "average": 0.033194444444,
-                    "eligible_matches": 9
+                    "total": 0.95,
+                    "average": 0.095,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -6.11,
-                    "average": -0.678888888889,
-                    "eligible_matches": 9
+                    "total": -4.235,
+                    "average": -0.4235,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -2.905625,
-                    "average": -0.322847222222
+                    "total": -1.6425,
+                    "average": -0.16425
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -1.085,
-                    "average": -0.120555555556,
-                    "eligible_matches": 9
+                    "total": -1.49125,
+                    "average": -0.149125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 2.98,
-                    "average": 0.331111111111,
-                    "eligible_matches": 9
+                    "total": 2.105,
+                    "average": 0.2105,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 0.9475,
-                    "average": 0.105277777778
+                    "total": 0.306875,
+                    "average": 0.0306875
                   }
                 }
               }
@@ -664,54 +664,54 @@
             },
             {
               "name": "N\u00fcrnberg",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 4.84,
-                    "average": 0.537777777778,
-                    "eligible_matches": 9
+                    "total": 5.085,
+                    "average": 0.5085,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 1.25,
-                    "average": 0.138888888889,
-                    "eligible_matches": 9
+                    "total": 2.25,
+                    "average": 0.225,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 3.045,
-                    "average": 0.338333333333
+                    "total": 3.6675,
+                    "average": 0.36675
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 2.46625,
-                    "average": 0.274027777778,
-                    "eligible_matches": 9
+                    "total": 2.06,
+                    "average": 0.206,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 1.115,
-                    "average": 0.123888888889,
-                    "eligible_matches": 9
+                    "total": 0.24,
+                    "average": 0.024,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 1.790625,
-                    "average": 0.198958333333
+                    "total": 1.15,
+                    "average": 0.115
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 2.37375,
-                    "average": 0.26375,
-                    "eligible_matches": 9
+                    "total": 3.025,
+                    "average": 0.3025,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 0.135,
-                    "average": 0.015,
-                    "eligible_matches": 9
+                    "total": 2.01,
+                    "average": 0.201,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 1.254375,
-                    "average": 0.139375
+                    "total": 2.5175,
+                    "average": 0.25175
                   }
                 }
               }
@@ -880,54 +880,54 @@
             },
             {
               "name": "VfL Bochum 1848",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.31625,
-                    "average": -0.035138888889,
-                    "eligible_matches": 9
+                    "total": -0.80625,
+                    "average": -0.080625,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -2.875,
-                    "average": -0.319444444444,
-                    "eligible_matches": 9
+                    "total": -3.875,
+                    "average": -0.3875,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.595625,
-                    "average": -0.177291666667
+                    "total": -2.340625,
+                    "average": -0.2340625
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.0525,
-                    "average": -0.005833333333,
-                    "eligible_matches": 9
+                    "total": -0.1225,
+                    "average": -0.01225,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -2.375,
-                    "average": -0.263888888889,
-                    "eligible_matches": 9
+                    "total": -2.125,
+                    "average": -0.2125,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.21375,
-                    "average": -0.134861111111
+                    "total": -1.12375,
+                    "average": -0.112375
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.26375,
-                    "average": -0.029305555556,
-                    "eligible_matches": 9
+                    "total": -0.68375,
+                    "average": -0.068375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -0.5,
-                    "average": -0.055555555556,
-                    "eligible_matches": 9
+                    "total": -1.75,
+                    "average": -0.175,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.381875,
-                    "average": -0.042430555556
+                    "total": -1.216875,
+                    "average": -0.1216875
                   }
                 }
               }
@@ -2088,54 +2088,54 @@
             },
             {
               "name": "Grazer AK",
-              "matches_played": 13,
+              "matches_played": 14,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 2.59875,
-                    "average": 0.259875,
-                    "eligible_matches": 10
+                    "total": 2.70875,
+                    "average": 0.24625,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 4.775,
-                    "average": 0.4775,
-                    "eligible_matches": 10
+                    "total": 7.275,
+                    "average": 0.661363636364,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 3.686875,
-                    "average": 0.3686875
+                    "total": 4.991875,
+                    "average": 0.453806818182
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -3.5475,
-                    "average": -0.35475,
-                    "eligible_matches": 10
+                    "total": -2.9625,
+                    "average": -0.269318181818,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -5.24,
-                    "average": -0.524,
-                    "eligible_matches": 10
+                    "total": -4.365,
+                    "average": -0.396818181818,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -4.39375,
-                    "average": -0.439375
+                    "total": -3.66375,
+                    "average": -0.333068181818
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 6.14625,
-                    "average": 0.614625,
-                    "eligible_matches": 10
+                    "total": 5.67125,
+                    "average": 0.515568181818,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 10.015,
-                    "average": 1.0015,
-                    "eligible_matches": 10
+                    "total": 11.64,
+                    "average": 1.058181818182,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 8.080625,
-                    "average": 0.8080625
+                    "total": 8.655625,
+                    "average": 0.786875
                   }
                 }
               }
@@ -2250,54 +2250,54 @@
             },
             {
               "name": "Rheindorf Altach",
-              "matches_played": 13,
+              "matches_played": 14,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -3.72375,
-                    "average": -0.372375,
-                    "eligible_matches": 10
+                    "total": -3.61375,
+                    "average": -0.328522727273,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -5.735,
-                    "average": -0.5735,
-                    "eligible_matches": 10
+                    "total": -3.235,
+                    "average": -0.294090909091,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -4.729375,
-                    "average": -0.4729375
+                    "total": -3.424375,
+                    "average": -0.311306818182
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -1.37625,
-                    "average": -0.137625,
-                    "eligible_matches": 10
+                    "total": -1.85125,
+                    "average": -0.168295454545,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -4.5,
-                    "average": -0.45,
-                    "eligible_matches": 10
+                    "total": -2.875,
+                    "average": -0.261363636364,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -2.938125,
-                    "average": -0.2938125
+                    "total": -2.363125,
+                    "average": -0.214829545455
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -2.3475,
-                    "average": -0.23475,
-                    "eligible_matches": 10
+                    "total": -1.7625,
+                    "average": -0.160227272727,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -1.235,
-                    "average": -0.1235,
-                    "eligible_matches": 10
+                    "total": -0.36,
+                    "average": -0.032727272727,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -1.79125,
-                    "average": -0.179125
+                    "total": -1.06125,
+                    "average": -0.096477272727
                   }
                 }
               }
@@ -10090,54 +10090,54 @@
             },
             {
               "name": "FC Den Bosch",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 1.4825,
-                    "average": 0.114038461538,
-                    "eligible_matches": 13
+                    "total": 2.42,
+                    "average": 0.172857142857,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": -5.625,
-                    "average": -0.432692307692,
-                    "eligible_matches": 13
+                    "total": -0.75,
+                    "average": -0.053571428571,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": -2.07125,
-                    "average": -0.159326923077
+                    "total": 0.835,
+                    "average": 0.059642857143
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.72875,
-                    "average": 0.056057692308,
-                    "eligible_matches": 13
+                    "total": -0.085,
+                    "average": -0.006071428571,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": -0.37,
-                    "average": -0.028461538462,
-                    "eligible_matches": 13
+                    "total": 0.255,
+                    "average": 0.018214285714,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": 0.179375,
-                    "average": 0.013798076923
+                    "total": 0.085,
+                    "average": 0.006071428571
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 0.75375,
-                    "average": 0.057980769231,
-                    "eligible_matches": 13
+                    "total": 2.505,
+                    "average": 0.178928571429,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": -5.255,
-                    "average": -0.404230769231,
-                    "eligible_matches": 13
+                    "total": -1.005,
+                    "average": -0.071785714286,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": -2.250625,
-                    "average": -0.173125
+                    "total": 0.75,
+                    "average": 0.053571428571
                   }
                 }
               }
@@ -10414,108 +10414,108 @@
             },
             {
               "name": "Heracles Almelo",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 3.47625,
-                    "average": 0.2896875,
-                    "eligible_matches": 12
+                    "total": 6.475,
+                    "average": 0.498076923077,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": -1.135,
-                    "average": -0.094583333333,
-                    "eligible_matches": 12
+                    "total": 3.74,
+                    "average": 0.287692307692,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 1.170625,
-                    "average": 0.097552083333
+                    "total": 5.1075,
+                    "average": 0.392884615385
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 6.795,
-                    "average": 0.56625,
-                    "eligible_matches": 12
+                    "total": 8.20125,
+                    "average": 0.630865384615,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": 3.485,
-                    "average": 0.290416666667,
-                    "eligible_matches": 12
+                    "total": 5.985,
+                    "average": 0.460384615385,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 5.14,
-                    "average": 0.428333333333
+                    "total": 7.093125,
+                    "average": 0.545625
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -3.31875,
-                    "average": -0.2765625,
-                    "eligible_matches": 12
+                    "total": -1.72625,
+                    "average": -0.132788461538,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": -4.62,
-                    "average": -0.385,
-                    "eligible_matches": 12
+                    "total": -2.245,
+                    "average": -0.172692307692,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": -3.969375,
-                    "average": -0.33078125
+                    "total": -1.985625,
+                    "average": -0.152740384615
                   }
                 }
               }
             },
             {
               "name": "Jong Ajax",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 2.17875,
-                    "average": 0.167596153846,
-                    "eligible_matches": 13
+                    "total": 5.1775,
+                    "average": 0.369821428571,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": 4.61,
-                    "average": 0.354615384615,
-                    "eligible_matches": 13
+                    "total": 9.485,
+                    "average": 0.6775,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": 3.394375,
-                    "average": 0.261105769231
+                    "total": 7.33125,
+                    "average": 0.523660714286
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.93875,
-                    "average": 0.072211538462,
-                    "eligible_matches": 13
+                    "total": 2.53125,
+                    "average": 0.180803571429,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": 2.485,
-                    "average": 0.191153846154,
-                    "eligible_matches": 13
+                    "total": 4.86,
+                    "average": 0.347142857143,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": 1.711875,
-                    "average": 0.131682692308
+                    "total": 3.695625,
+                    "average": 0.263973214286
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 1.24,
-                    "average": 0.095384615385,
-                    "eligible_matches": 13
+                    "total": 2.64625,
+                    "average": 0.189017857143,
+                    "eligible_matches": 14
                   },
                   "goals": {
-                    "total": 2.125,
-                    "average": 0.163461538462,
-                    "eligible_matches": 13
+                    "total": 4.625,
+                    "average": 0.330357142857,
+                    "eligible_matches": 14
                   },
                   "xg_goals": {
-                    "total": 1.6825,
-                    "average": 0.129423076923
+                    "total": 3.635625,
+                    "average": 0.2596875
                   }
                 }
               }
@@ -10630,162 +10630,162 @@
             },
             {
               "name": "Jong PSV",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 4.70625,
-                    "average": 0.3921875,
-                    "eligible_matches": 12
+                    "total": 5.53625,
+                    "average": 0.425865384615,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": -5.005,
-                    "average": -0.417083333333,
-                    "eligible_matches": 12
+                    "total": -2.88,
+                    "average": -0.221538461538,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": -0.149375,
-                    "average": -0.012447916667
+                    "total": 1.328125,
+                    "average": 0.102163461538
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.8975,
-                    "average": -0.074791666667,
-                    "eligible_matches": 12
+                    "total": -0.9975,
+                    "average": -0.076730769231,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": -5.135,
-                    "average": -0.427916666667,
-                    "eligible_matches": 12
+                    "total": -4.51,
+                    "average": -0.346923076923,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": -3.01625,
-                    "average": -0.251354166667
+                    "total": -2.75375,
+                    "average": -0.211826923077
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 5.60375,
-                    "average": 0.466979166667,
-                    "eligible_matches": 12
+                    "total": 6.53375,
+                    "average": 0.502596153846,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": 0.13,
-                    "average": 0.010833333333,
-                    "eligible_matches": 12
+                    "total": 1.63,
+                    "average": 0.125384615385,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 2.866875,
-                    "average": 0.23890625
+                    "total": 4.081875,
+                    "average": 0.313990384615
                   }
                 }
               }
             },
             {
               "name": "MVV Maastricht",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -1.53875,
-                    "average": -0.109910714286,
-                    "eligible_matches": 14
+                    "total": -0.70875,
+                    "average": -0.04725,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": 1.51,
-                    "average": 0.107857142857,
-                    "eligible_matches": 14
+                    "total": 3.635,
+                    "average": 0.242333333333,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": -0.014375,
-                    "average": -0.001026785714
+                    "total": 1.463125,
+                    "average": 0.097541666667
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -2.24625,
-                    "average": -0.160446428571,
-                    "eligible_matches": 14
+                    "total": -1.31625,
+                    "average": -0.08775,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": -3.26,
-                    "average": -0.232857142857,
-                    "eligible_matches": 14
+                    "total": -1.76,
+                    "average": -0.117333333333,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": -2.753125,
-                    "average": -0.196651785714
+                    "total": -1.538125,
+                    "average": -0.102541666667
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 0.7075,
-                    "average": 0.050535714286,
-                    "eligible_matches": 14
+                    "total": 0.6075,
+                    "average": 0.0405,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": 4.77,
-                    "average": 0.340714285714,
-                    "eligible_matches": 14
+                    "total": 5.395,
+                    "average": 0.359666666667,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": 2.73875,
-                    "average": 0.195625
+                    "total": 3.00125,
+                    "average": 0.200083333333
                   }
                 }
               }
             },
             {
               "name": "NAC Breda",
-              "matches_played": 16,
+              "matches_played": 17,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -2.70375,
-                    "average": -0.193125,
-                    "eligible_matches": 14
+                    "total": -1.76625,
+                    "average": -0.11775,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": 1.75,
-                    "average": 0.125,
-                    "eligible_matches": 14
+                    "total": 6.625,
+                    "average": 0.441666666667,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": -0.476875,
-                    "average": -0.0340625
+                    "total": 2.429375,
+                    "average": 0.161958333333
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 2.41375,
-                    "average": 0.172410714286,
-                    "eligible_matches": 14
+                    "total": 4.165,
+                    "average": 0.277666666667,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": 2.39,
-                    "average": 0.170714285714,
-                    "eligible_matches": 14
+                    "total": 6.64,
+                    "average": 0.442666666667,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": 2.401875,
-                    "average": 0.1715625
+                    "total": 5.4025,
+                    "average": 0.360166666667
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -5.1175,
-                    "average": -0.365535714286,
-                    "eligible_matches": 14
+                    "total": -5.93125,
+                    "average": -0.395416666667,
+                    "eligible_matches": 15
                   },
                   "goals": {
-                    "total": -0.64,
-                    "average": -0.045714285714,
-                    "eligible_matches": 14
+                    "total": -0.015,
+                    "average": -0.001,
+                    "eligible_matches": 15
                   },
                   "xg_goals": {
-                    "total": -2.87875,
-                    "average": -0.205625
+                    "total": -2.973125,
+                    "average": -0.198208333333
                   }
                 }
               }
@@ -15976,54 +15976,54 @@
             },
             {
               "name": "FC Groningen",
-              "matches_played": 13,
+              "matches_played": 14,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -1.655,
-                    "average": -0.183888888889,
-                    "eligible_matches": 9
+                    "total": -1.42875,
+                    "average": -0.142875,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 5.75,
-                    "average": 0.638888888889,
-                    "eligible_matches": 9
+                    "total": 2.875,
+                    "average": 0.2875,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 2.0475,
-                    "average": 0.2275
+                    "total": 0.723125,
+                    "average": 0.0723125
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -1.32375,
-                    "average": -0.147083333333,
-                    "eligible_matches": 9
+                    "total": -0.42125,
+                    "average": -0.042125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 3.005,
-                    "average": 0.333888888889,
-                    "eligible_matches": 9
+                    "total": 1.005,
+                    "average": 0.1005,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 0.840625,
-                    "average": 0.093402777778
+                    "total": 0.291875,
+                    "average": 0.0291875
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.33125,
-                    "average": -0.036805555556,
-                    "eligible_matches": 9
+                    "total": -1.0075,
+                    "average": -0.10075,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 2.745,
-                    "average": 0.305,
-                    "eligible_matches": 9
+                    "total": 1.87,
+                    "average": 0.187,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 1.206875,
-                    "average": 0.134097222222
+                    "total": 0.43125,
+                    "average": 0.043125
                   }
                 }
               }
@@ -16678,54 +16678,54 @@
             },
             {
               "name": "Willem II",
-              "matches_played": 13,
+              "matches_played": 14,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -1.13125,
-                    "average": -0.125694444444,
-                    "eligible_matches": 9
+                    "total": -0.905,
+                    "average": -0.0905,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 5.625,
-                    "average": 0.625,
-                    "eligible_matches": 9
+                    "total": 2.75,
+                    "average": 0.275,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 2.246875,
-                    "average": 0.249652777778
+                    "total": 0.9225,
+                    "average": 0.09225
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -3.515,
-                    "average": -0.390555555556,
-                    "eligible_matches": 9
+                    "total": -4.19125,
+                    "average": -0.419125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -4.135,
-                    "average": -0.459444444444,
-                    "eligible_matches": 9
+                    "total": -5.01,
+                    "average": -0.501,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -3.825,
-                    "average": -0.425
+                    "total": -4.600625,
+                    "average": -0.4600625
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 2.38375,
-                    "average": 0.264861111111,
-                    "eligible_matches": 9
+                    "total": 3.28625,
+                    "average": 0.328625,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 9.76,
-                    "average": 1.084444444444,
-                    "eligible_matches": 9
+                    "total": 7.76,
+                    "average": 0.776,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 6.071875,
-                    "average": 0.674652777778
+                    "total": 5.523125,
+                    "average": 0.5523125
                   }
                 }
               }
@@ -29597,54 +29597,54 @@
             },
             {
               "name": "Mar\u00edtimo",
-              "matches_played": 10,
+              "matches_played": 11,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 1.05,
-                    "average": 0.15,
-                    "eligible_matches": 7
+                    "total": 0.9875,
+                    "average": 0.1234375,
+                    "eligible_matches": 8
                   },
                   "goals": {
-                    "total": 5.37,
-                    "average": 0.767142857143,
-                    "eligible_matches": 7
+                    "total": 5.87,
+                    "average": 0.73375,
+                    "eligible_matches": 8
                   },
                   "xg_goals": {
-                    "total": 3.21,
-                    "average": 0.458571428571
+                    "total": 3.42875,
+                    "average": 0.42859375
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.82,
-                    "average": -0.117142857143,
-                    "eligible_matches": 7
+                    "total": -0.96125,
+                    "average": -0.12015625,
+                    "eligible_matches": 8
                   },
                   "goals": {
-                    "total": -0.13,
-                    "average": -0.018571428571,
-                    "eligible_matches": 7
+                    "total": 0.12,
+                    "average": 0.015,
+                    "eligible_matches": 8
                   },
                   "xg_goals": {
-                    "total": -0.475,
-                    "average": -0.067857142857
+                    "total": -0.420625,
+                    "average": -0.052578125
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 1.87,
-                    "average": 0.267142857143,
-                    "eligible_matches": 7
+                    "total": 1.94875,
+                    "average": 0.24359375,
+                    "eligible_matches": 8
                   },
                   "goals": {
-                    "total": 5.5,
-                    "average": 0.785714285714,
-                    "eligible_matches": 7
+                    "total": 5.75,
+                    "average": 0.71875,
+                    "eligible_matches": 8
                   },
                   "xg_goals": {
-                    "total": 3.685,
-                    "average": 0.526428571429
+                    "total": 3.849375,
+                    "average": 0.481171875
                   }
                 }
               }
@@ -29705,54 +29705,54 @@
             },
             {
               "name": "Nacional",
-              "matches_played": 11,
+              "matches_played": 12,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.97375,
-                    "average": -0.108194444444,
-                    "eligible_matches": 9
+                    "total": -1.03625,
+                    "average": -0.103625,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.51,
-                    "average": -0.167777777778,
-                    "eligible_matches": 9
+                    "total": -1.01,
+                    "average": -0.101,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.241875,
-                    "average": -0.137986111111
+                    "total": -1.023125,
+                    "average": -0.1023125
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.61625,
-                    "average": -0.068472222222,
-                    "eligible_matches": 9
+                    "total": -0.5375,
+                    "average": -0.05375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.76,
-                    "average": -0.195555555556,
-                    "eligible_matches": 9
+                    "total": -1.51,
+                    "average": -0.151,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.188125,
-                    "average": -0.132013888889
+                    "total": -1.02375,
+                    "average": -0.102375
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.3575,
-                    "average": -0.039722222222,
-                    "eligible_matches": 9
+                    "total": -0.49875,
+                    "average": -0.049875,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 0.25,
-                    "average": 0.027777777778,
-                    "eligible_matches": 9
+                    "total": 0.5,
+                    "average": 0.05,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.05375,
-                    "average": -0.005972222222
+                    "total": 0.000625,
+                    "average": 6.25e-05
                   }
                 }
               }
@@ -54346,54 +54346,54 @@
             },
             {
               "name": "KV Kortrijk",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.45875,
-                    "average": -0.050972222222,
-                    "eligible_matches": 9
+                    "total": 0.28125,
+                    "average": 0.028125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.5,
-                    "average": -0.166666666667,
-                    "eligible_matches": 9
+                    "total": 0.25,
+                    "average": 0.025,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.979375,
-                    "average": -0.108819444444
+                    "total": 0.265625,
+                    "average": 0.0265625
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.1225,
-                    "average": 0.013611111111,
-                    "eligible_matches": 9
+                    "total": 0.1275,
+                    "average": 0.01275,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -3.62,
-                    "average": -0.402222222222,
-                    "eligible_matches": 9
+                    "total": -2.37,
+                    "average": -0.237,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.74875,
-                    "average": -0.194305555556
+                    "total": -1.12125,
+                    "average": -0.112125
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.58125,
-                    "average": -0.064583333333,
-                    "eligible_matches": 9
+                    "total": 0.15375,
+                    "average": 0.015375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 2.12,
-                    "average": 0.235555555556,
-                    "eligible_matches": 9
+                    "total": 2.62,
+                    "average": 0.262,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 0.769375,
-                    "average": 0.085486111111
+                    "total": 1.386875,
+                    "average": 0.1386875
                   }
                 }
               }
@@ -54562,54 +54562,54 @@
             },
             {
               "name": "OH Leuven",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 4.08125,
-                    "average": 0.51015625,
-                    "eligible_matches": 8
+                    "total": 4.82125,
+                    "average": 0.535694444444,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": -2.135,
-                    "average": -0.266875,
-                    "eligible_matches": 8
+                    "total": -0.385,
+                    "average": -0.042777777778,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": 0.973125,
-                    "average": 0.121640625
+                    "total": 2.218125,
+                    "average": 0.246458333333
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.635,
-                    "average": 0.079375,
-                    "eligible_matches": 8
+                    "total": 1.37,
+                    "average": 0.152222222222,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": 1.125,
-                    "average": 0.140625,
-                    "eligible_matches": 8
+                    "total": 1.625,
+                    "average": 0.180555555556,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": 0.88,
-                    "average": 0.11
+                    "total": 1.4975,
+                    "average": 0.166388888889
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 3.44625,
-                    "average": 0.43078125,
-                    "eligible_matches": 8
+                    "total": 3.45125,
+                    "average": 0.383472222222,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": -3.26,
-                    "average": -0.4075,
-                    "eligible_matches": 8
+                    "total": -2.01,
+                    "average": -0.223333333333,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": 0.093125,
-                    "average": 0.011640625
+                    "total": 0.720625,
+                    "average": 0.080069444444
                   }
                 }
               }
@@ -58106,162 +58106,162 @@
             },
             {
               "name": "Al Ittihad",
-              "matches_played": 11,
+              "matches_played": 12,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.74,
-                    "average": -0.082222222222,
-                    "eligible_matches": 9
+                    "total": -0.485,
+                    "average": -0.0485,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 2.11,
-                    "average": 0.234444444444,
-                    "eligible_matches": 9
+                    "total": 0.735,
+                    "average": 0.0735,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 0.685,
-                    "average": 0.076111111111
+                    "total": 0.125,
+                    "average": 0.0125
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 0.95,
-                    "average": 0.105555555556,
-                    "eligible_matches": 9
+                    "total": 1.32375,
+                    "average": 0.132375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 5.38,
-                    "average": 0.597777777778,
-                    "eligible_matches": 9
+                    "total": 4.88,
+                    "average": 0.488,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 3.165,
-                    "average": 0.351666666667
+                    "total": 3.101875,
+                    "average": 0.3101875
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -1.69,
-                    "average": -0.187777777778,
-                    "eligible_matches": 9
+                    "total": -1.80875,
+                    "average": -0.180875,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -3.27,
-                    "average": -0.363333333333,
-                    "eligible_matches": 9
+                    "total": -4.145,
+                    "average": -0.4145,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -2.48,
-                    "average": -0.275555555556
+                    "total": -2.976875,
+                    "average": -0.2976875
                   }
                 }
               }
             },
             {
               "name": "Al Khaleej",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -2.14,
-                    "average": -0.214,
-                    "eligible_matches": 10
+                    "total": -3.52,
+                    "average": -0.32,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -4.12,
-                    "average": -0.412,
-                    "eligible_matches": 10
+                    "total": -5.995,
+                    "average": -0.545,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -3.13,
-                    "average": -0.313
+                    "total": -4.7575,
+                    "average": -0.4325
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -1.52,
-                    "average": -0.152,
-                    "eligible_matches": 10
+                    "total": -2.675,
+                    "average": -0.243181818182,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -0.75,
-                    "average": -0.075,
-                    "eligible_matches": 10
+                    "total": -3.0,
+                    "average": -0.272727272727,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -1.135,
-                    "average": -0.1135
+                    "total": -2.8375,
+                    "average": -0.257954545455
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.62,
-                    "average": -0.062,
-                    "eligible_matches": 10
+                    "total": -0.845,
+                    "average": -0.076818181818,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -3.37,
-                    "average": -0.337,
-                    "eligible_matches": 10
+                    "total": -2.995,
+                    "average": -0.272272727273,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -1.995,
-                    "average": -0.1995
+                    "total": -1.92,
+                    "average": -0.174545454545
                   }
                 }
               }
             },
             {
               "name": "Al Kholood",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 11.99,
-                    "average": 1.332222222222,
-                    "eligible_matches": 9
+                    "total": 10.61,
+                    "average": 1.061,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 14.26,
-                    "average": 1.584444444444,
-                    "eligible_matches": 9
+                    "total": 12.385,
+                    "average": 1.2385,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 13.125,
-                    "average": 1.458333333333
+                    "total": 11.4975,
+                    "average": 1.14975
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 4.78,
-                    "average": 0.531111111111,
-                    "eligible_matches": 9
+                    "total": 4.555,
+                    "average": 0.4555,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 3.01,
-                    "average": 0.334444444444,
-                    "eligible_matches": 9
+                    "total": 3.385,
+                    "average": 0.3385,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 3.895,
-                    "average": 0.432777777778
+                    "total": 3.97,
+                    "average": 0.397
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 7.21,
-                    "average": 0.801111111111,
-                    "eligible_matches": 9
+                    "total": 6.055,
+                    "average": 0.6055,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 11.25,
-                    "average": 1.25,
-                    "eligible_matches": 9
+                    "total": 9.0,
+                    "average": 0.9,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 9.23,
-                    "average": 1.025555555556
+                    "total": 7.5275,
+                    "average": 0.75275
                   }
                 }
               }
@@ -58484,162 +58484,162 @@
             },
             {
               "name": "Al-Fayha",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 4.34,
-                    "average": 0.434,
-                    "eligible_matches": 10
+                    "total": 3.6125,
+                    "average": 0.328409090909,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 8.86,
-                    "average": 0.886,
-                    "eligible_matches": 10
+                    "total": 6.985,
+                    "average": 0.635,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 6.6,
-                    "average": 0.66
+                    "total": 5.29875,
+                    "average": 0.481704545455
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -1.28,
-                    "average": -0.128,
-                    "eligible_matches": 10
+                    "total": -1.7325,
+                    "average": -0.1575,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 3.87,
-                    "average": 0.387,
-                    "eligible_matches": 10
+                    "total": 2.37,
+                    "average": 0.215454545455,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 1.295,
-                    "average": 0.1295
+                    "total": 0.31875,
+                    "average": 0.028977272727
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 5.62,
-                    "average": 0.562,
-                    "eligible_matches": 10
+                    "total": 5.345,
+                    "average": 0.485909090909,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 4.99,
-                    "average": 0.499,
-                    "eligible_matches": 10
+                    "total": 4.615,
+                    "average": 0.419545454545,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 5.305,
-                    "average": 0.5305
+                    "total": 4.98,
+                    "average": 0.452727272727
                   }
                 }
               }
             },
             {
               "name": "Al-Qadsiah",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 6.76,
-                    "average": 0.676,
-                    "eligible_matches": 10
+                    "total": 6.0325,
+                    "average": 0.548409090909,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 7.9,
-                    "average": 0.79,
-                    "eligible_matches": 10
+                    "total": 6.025,
+                    "average": 0.547727272727,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 7.33,
-                    "average": 0.733
+                    "total": 6.02875,
+                    "average": 0.548068181818
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 6.86,
-                    "average": 0.686,
-                    "eligible_matches": 10
+                    "total": 6.585,
+                    "average": 0.598636363636,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 7.39,
-                    "average": 0.739,
-                    "eligible_matches": 10
+                    "total": 7.015,
+                    "average": 0.637727272727,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 7.125,
-                    "average": 0.7125
+                    "total": 6.8,
+                    "average": 0.618181818182
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.1,
-                    "average": -0.01,
-                    "eligible_matches": 10
+                    "total": -0.5525,
+                    "average": -0.050227272727,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 0.51,
-                    "average": 0.051,
-                    "eligible_matches": 10
+                    "total": -0.99,
+                    "average": -0.09,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 0.205,
-                    "average": 0.0205
+                    "total": -0.77125,
+                    "average": -0.070113636364
                   }
                 }
               }
             },
             {
               "name": "NEOM SC",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 1.97,
-                    "average": 0.218888888889,
-                    "eligible_matches": 9
+                    "total": 2.225,
+                    "average": 0.2225,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 3.38,
-                    "average": 0.375555555556,
-                    "eligible_matches": 9
+                    "total": 2.005,
+                    "average": 0.2005,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 2.675,
-                    "average": 0.297222222222
+                    "total": 2.115,
+                    "average": 0.2115
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 1.31,
-                    "average": 0.145555555556,
-                    "eligible_matches": 9
+                    "total": 1.19125,
+                    "average": 0.119125,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": 4.5,
-                    "average": 0.5,
-                    "eligible_matches": 9
+                    "total": 3.625,
+                    "average": 0.3625,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": 2.905,
-                    "average": 0.322777777778
+                    "total": 2.408125,
+                    "average": 0.2408125
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 0.66,
-                    "average": 0.073333333333,
-                    "eligible_matches": 9
+                    "total": 1.03375,
+                    "average": 0.103375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -1.12,
-                    "average": -0.124444444444,
-                    "eligible_matches": 9
+                    "total": -1.62,
+                    "average": -0.162,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.23,
-                    "average": -0.025555555556
+                    "total": -0.293125,
+                    "average": -0.0293125
                   }
                 }
               }
@@ -73854,54 +73854,54 @@
           "teams": [
             {
               "name": "Alanyaspor",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 2.86,
-                    "average": 0.3575,
-                    "eligible_matches": 8
+                    "total": 2.7475,
+                    "average": 0.305277777778,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": -0.755,
-                    "average": -0.094375,
-                    "eligible_matches": 8
+                    "total": -0.88,
+                    "average": -0.097777777778,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": 1.0525,
-                    "average": 0.1315625
+                    "total": 0.93375,
+                    "average": 0.10375
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -1.185,
-                    "average": -0.148125,
-                    "eligible_matches": 8
+                    "total": -1.91875,
+                    "average": -0.213194444444,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": -4.255,
-                    "average": -0.531875,
-                    "eligible_matches": 8
+                    "total": -4.755,
+                    "average": -0.528333333333,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": -2.72,
-                    "average": -0.34
+                    "total": -3.336875,
+                    "average": -0.370763888889
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 4.045,
-                    "average": 0.505625,
-                    "eligible_matches": 8
+                    "total": 4.66625,
+                    "average": 0.518472222222,
+                    "eligible_matches": 9
                   },
                   "goals": {
-                    "total": 3.5,
-                    "average": 0.4375,
-                    "eligible_matches": 8
+                    "total": 3.875,
+                    "average": 0.430555555556,
+                    "eligible_matches": 9
                   },
                   "xg_goals": {
-                    "total": 3.7725,
-                    "average": 0.4715625
+                    "total": 4.270625,
+                    "average": 0.474513888889
                   }
                 }
               }
@@ -74448,54 +74448,54 @@
             },
             {
               "name": "Kas\u0131mpa\u015fa",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.5975,
-                    "average": -0.066388888889,
-                    "eligible_matches": 9
+                    "total": -0.29,
+                    "average": -0.029,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -2.13,
-                    "average": -0.236666666667,
-                    "eligible_matches": 9
+                    "total": 0.12,
+                    "average": 0.012,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.36375,
-                    "average": -0.151527777778
+                    "total": -0.085,
+                    "average": -0.0085
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -0.435,
-                    "average": -0.048333333333,
-                    "eligible_matches": 9
+                    "total": -0.75375,
+                    "average": -0.075375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -2.005,
-                    "average": -0.222777777778,
-                    "eligible_matches": 9
+                    "total": -1.505,
+                    "average": -0.1505,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -1.22,
-                    "average": -0.135555555556
+                    "total": -1.129375,
+                    "average": -0.1129375
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -0.1625,
-                    "average": -0.018055555556,
-                    "eligible_matches": 9
+                    "total": 0.46375,
+                    "average": 0.046375,
+                    "eligible_matches": 10
                   },
                   "goals": {
-                    "total": -0.125,
-                    "average": -0.013888888889,
-                    "eligible_matches": 9
+                    "total": 1.625,
+                    "average": 0.1625,
+                    "eligible_matches": 10
                   },
                   "xg_goals": {
-                    "total": -0.14375,
-                    "average": -0.015972222222
+                    "total": 1.044375,
+                    "average": 0.1044375
                   }
                 }
               }
@@ -74556,108 +74556,108 @@
             },
             {
               "name": "Konyaspor",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -4.4825,
-                    "average": -0.44825,
-                    "eligible_matches": 10
+                    "total": -4.595,
+                    "average": -0.417727272727,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -4.88,
-                    "average": -0.488,
-                    "eligible_matches": 10
+                    "total": -5.005,
+                    "average": -0.455,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -4.68125,
-                    "average": -0.468125
+                    "total": -4.8,
+                    "average": -0.436363636364
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -2.79875,
-                    "average": -0.279875,
-                    "eligible_matches": 10
+                    "total": -2.1775,
+                    "average": -0.197954545455,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -6.005,
-                    "average": -0.6005,
-                    "eligible_matches": 10
+                    "total": -5.63,
+                    "average": -0.511818181818,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -4.401875,
-                    "average": -0.4401875
+                    "total": -3.90375,
+                    "average": -0.354886363636
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -1.68375,
-                    "average": -0.168375,
-                    "eligible_matches": 10
+                    "total": -2.4175,
+                    "average": -0.219772727273,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 1.125,
-                    "average": 0.1125,
-                    "eligible_matches": 10
+                    "total": 0.625,
+                    "average": 0.056818181818,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -0.279375,
-                    "average": -0.0279375
+                    "total": -0.89625,
+                    "average": -0.081477272727
                   }
                 }
               }
             },
             {
               "name": "Rizespor",
-              "matches_played": 12,
+              "matches_played": 13,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": -0.1825,
-                    "average": -0.01825,
-                    "eligible_matches": 10
+                    "total": 0.125,
+                    "average": 0.011363636364,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -5.385,
-                    "average": -0.5385,
-                    "eligible_matches": 10
+                    "total": -3.135,
+                    "average": -0.285,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -2.78375,
-                    "average": -0.278375
+                    "total": -1.505,
+                    "average": -0.136818181818
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 2.56875,
-                    "average": 0.256875,
-                    "eligible_matches": 10
+                    "total": 3.195,
+                    "average": 0.290454545455,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": 0.995,
-                    "average": 0.0995,
-                    "eligible_matches": 10
+                    "total": 2.745,
+                    "average": 0.249545454545,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": 1.781875,
-                    "average": 0.1781875
+                    "total": 2.97,
+                    "average": 0.27
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -2.75125,
-                    "average": -0.275125,
-                    "eligible_matches": 10
+                    "total": -3.07,
+                    "average": -0.279090909091,
+                    "eligible_matches": 11
                   },
                   "goals": {
-                    "total": -6.38,
-                    "average": -0.638,
-                    "eligible_matches": 10
+                    "total": -5.88,
+                    "average": -0.534545454545,
+                    "eligible_matches": 11
                   },
                   "xg_goals": {
-                    "total": -4.565625,
-                    "average": -0.4565625
+                    "total": -4.475,
+                    "average": -0.406818181818
                   }
                 }
               }
@@ -78626,54 +78626,54 @@
             },
             {
               "name": "Br\u00f8ndby IF",
-              "matches_played": 15,
+              "matches_played": 16,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 0.95375,
-                    "average": 0.079479166667,
-                    "eligible_matches": 12
+                    "total": 1.28875,
+                    "average": 0.099134615385,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": 5.255,
-                    "average": 0.437916666667,
-                    "eligible_matches": 12
+                    "total": 4.255,
+                    "average": 0.327307692308,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 3.104375,
-                    "average": 0.258697916667
+                    "total": 2.771875,
+                    "average": 0.213221153846
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": 2.73375,
-                    "average": 0.2278125,
-                    "eligible_matches": 12
+                    "total": 3.2525,
+                    "average": 0.250192307692,
+                    "eligible_matches": 13
                   },
                   "goals": {
-                    "total": 0.88,
-                    "average": 0.073333333333,
-                    "eligible_matches": 12
+                    "total": -0.12,
+                    "average": -0.009230769231,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 1.806875,
-                    "average": 0.150572916667
+                    "total": 1.56625,
+                    "average": 0.120480769231
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": -1.78,
-                    "average": -0.148333333333,
-                    "eligible_matches": 12
+                    "total": -1.96375,
+                    "average": -0.151057692308,
+                    "eligible_matches": 13
                   },
                   "goals": {
                     "total": 4.375,
-                    "average": 0.364583333333,
-                    "eligible_matches": 12
+                    "average": 0.336538461538,
+                    "eligible_matches": 13
                   },
                   "xg_goals": {
-                    "total": 1.2975,
-                    "average": 0.108125
+                    "total": 1.205625,
+                    "average": 0.092740384615
                   }
                 }
               }
@@ -79112,54 +79112,54 @@
             },
             {
               "name": "S\u00f8nderjyske Fodbold",
-              "matches_played": 15,
+              "matches_played": 16,
               "views": {
                 "overall": {
                   "xg": {
-                    "total": 0.51875,
-                    "average": 0.047159090909,
-                    "eligible_matches": 11
+                    "total": 0.85375,
+                    "average": 0.071145833333,
+                    "eligible_matches": 12
                   },
                   "goals": {
-                    "total": 10.0,
-                    "average": 0.909090909091,
-                    "eligible_matches": 11
+                    "total": 9.0,
+                    "average": 0.75,
+                    "eligible_matches": 12
                   },
                   "xg_goals": {
-                    "total": 5.259375,
-                    "average": 0.478125
+                    "total": 4.926875,
+                    "average": 0.410572916667
                   }
                 },
                 "for": {
                   "xg": {
-                    "total": -2.2475,
-                    "average": -0.204318181818,
-                    "eligible_matches": 11
+                    "total": -2.43125,
+                    "average": -0.202604166667,
+                    "eligible_matches": 12
                   },
                   "goals": {
                     "total": 2.38,
-                    "average": 0.216363636364,
-                    "eligible_matches": 11
+                    "average": 0.198333333333,
+                    "eligible_matches": 12
                   },
                   "xg_goals": {
-                    "total": 0.06625,
-                    "average": 0.006022727273
+                    "total": -0.025625,
+                    "average": -0.002135416667
                   }
                 },
                 "against": {
                   "xg": {
-                    "total": 2.76625,
-                    "average": 0.251477272727,
-                    "eligible_matches": 11
+                    "total": 3.285,
+                    "average": 0.27375,
+                    "eligible_matches": 12
                   },
                   "goals": {
-                    "total": 7.62,
-                    "average": 0.692727272727,
-                    "eligible_matches": 11
+                    "total": 6.62,
+                    "average": 0.551666666667,
+                    "eligible_matches": 12
                   },
                   "xg_goals": {
-                    "total": 5.193125,
-                    "average": 0.472102272727
+                    "total": 4.9525,
+                    "average": 0.412708333333
                   }
                 }
               }
