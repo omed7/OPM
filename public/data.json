@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "b577cb7",
-    "generated_at": "2026-11-29T15:25:44Z"
+    "version": "5e561c3",
+    "generated_at": "2026-11-29T22:04:43Z"
   },
   "leagues": [
     {
@@ -40,23 +40,6 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Grazer AK",
-          "away_team": "Rheindorf Altach",
-          "date": "2026-11-27",
-          "home_goals": 2,
-          "away_goals": 3,
-          "home_xg": 1.95,
-          "away_xg": 0.88,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-27T18:30:00Z"
-        },
-        {
           "home_team": "Austria Lustenau",
           "away_team": "SK Rapid",
           "date": "2026-11-28",
@@ -89,6 +72,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T16:00:00Z"
+        },
+        {
+          "home_team": "Grazer AK",
+          "away_team": "Rheindorf Altach",
+          "date": "2026-11-27",
+          "home_goals": 2,
+          "away_goals": 3,
+          "home_xg": 1.95,
+          "away_xg": 0.88,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-27T18:30:00Z"
         }
       ]
     },
@@ -97,6 +97,40 @@
       "name": "Pro League",
       "metric": "xg",
       "fixtures": [
+        {
+          "home_team": "Cercle Brugge",
+          "away_team": "Mechelen",
+          "date": "2026-11-28",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 1.75,
+          "away_xg": 0.81,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T17:15:00Z"
+        },
+        {
+          "home_team": "Lommel SK",
+          "away_team": "Zulte-Waregem",
+          "date": "2026-11-28",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 1.12,
+          "away_xg": 1.31,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T19:45:00Z"
+        },
         {
           "home_team": "OH Leuven",
           "away_team": "KV Kortrijk",
@@ -130,40 +164,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T19:45:00Z"
-        },
-        {
-          "home_team": "Lommel SK",
-          "away_team": "Zulte-Waregem",
-          "date": "2026-11-28",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 1.12,
-          "away_xg": 1.31,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T19:45:00Z"
-        },
-        {
-          "home_team": "Cercle Brugge",
-          "away_team": "Mechelen",
-          "date": "2026-11-28",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 1.75,
-          "away_xg": 0.81,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T17:15:00Z"
         },
         {
           "home_team": "Westerlo",
@@ -207,23 +207,6 @@
           "kickoff_at": "2026-11-25T23:00:00Z"
         },
         {
-          "home_team": "S\u00e3o Paulo",
-          "away_team": "Remo",
-          "date": "2026-11-26",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 1.4,
-          "away_xg": 0.76,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-26T23:00:00Z"
-        },
-        {
           "home_team": "Fluminense",
           "away_team": "Cruzeiro",
           "date": "2026-11-27",
@@ -239,6 +222,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-27T23:00:00Z"
+        },
+        {
+          "home_team": "S\u00e3o Paulo",
+          "away_team": "Remo",
+          "date": "2026-11-26",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 1.4,
+          "away_xg": 0.76,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-26T23:00:00Z"
         }
       ]
     },
@@ -272,6 +272,23 @@
       "metric": "xg",
       "fixtures": [
         {
+          "home_team": "Dynamo Dresden",
+          "away_team": "St. Pauli",
+          "date": "2026-11-28",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 1.85,
+          "away_xg": 1.89,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T12:00:00Z"
+        },
+        {
           "home_team": "FC Heidenheim",
           "away_team": "N\u00fcrnberg",
           "date": "2026-11-27",
@@ -289,40 +306,6 @@
           "kickoff_at": "2026-11-27T17:30:00Z"
         },
         {
-          "home_team": "VfL Bochum 1848",
-          "away_team": "Darmstadt 98",
-          "date": "2026-11-27",
-          "home_goals": 2,
-          "away_goals": 0,
-          "home_xg": 1.5,
-          "away_xg": 0.85,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-27T17:30:00Z"
-        },
-        {
-          "home_team": "Osnabr\u00fcck",
-          "away_team": "Hannover 96",
-          "date": "2026-11-28",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 0.79,
-          "away_xg": 1.49,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T19:30:00Z"
-        },
-        {
           "home_team": "Hertha BSC",
           "away_team": "Karlsruher SC",
           "date": "2026-11-28",
@@ -330,23 +313,6 @@
           "away_goals": 0,
           "home_xg": 3.27,
           "away_xg": 0.63,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T12:00:00Z"
-        },
-        {
-          "home_team": "Dynamo Dresden",
-          "away_team": "St. Pauli",
-          "date": "2026-11-28",
-          "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 1.85,
-          "away_xg": 1.89,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -372,6 +338,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T12:00:00Z"
+        },
+        {
+          "home_team": "Osnabr\u00fcck",
+          "away_team": "Hannover 96",
+          "date": "2026-11-28",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 0.79,
+          "away_xg": 1.49,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T19:30:00Z"
+        },
+        {
+          "home_team": "VfL Bochum 1848",
+          "away_team": "Darmstadt 98",
+          "date": "2026-11-27",
+          "home_goals": 2,
+          "away_goals": 0,
+          "home_xg": 1.5,
+          "away_xg": 0.85,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-27T17:30:00Z"
         }
       ]
     },
@@ -380,6 +380,40 @@
       "name": "Liga MX",
       "metric": "xg",
       "fixtures": [
+        {
+          "home_team": "Am\u00e9rica",
+          "away_team": "Monterrey",
+          "date": "2026-11-29",
+          "home_goals": 0,
+          "away_goals": 2,
+          "home_xg": 0.88,
+          "away_xg": 3.08,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-29T03:10:00Z"
+        },
+        {
+          "home_team": "Atlas",
+          "away_team": "Toluca",
+          "date": "2026-11-29",
+          "home_goals": 2,
+          "away_goals": 2,
+          "home_xg": 1.87,
+          "away_xg": 2.1,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-29T01:00:00Z"
+        },
         {
           "home_team": "Le\u00f3n",
           "away_team": "Cruz Azul",
@@ -447,39 +481,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-26T01:00:00Z"
-        },
-        {
-          "home_team": "Am\u00e9rica",
-          "away_team": "Monterrey",
-          "date": "2026-11-29",
-          "home_goals": 0,
-          "away_goals": 2,
-          "home_xg": 0.88,
-          "away_xg": 3.08,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
-        },
-        {
-          "home_team": "Atlas",
-          "away_team": "Toluca",
-          "date": "2026-11-29",
-          "home_goals": 2,
-          "away_goals": 2,
-          "home_xg": 1.87,
-          "away_xg": 2.1,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-29T01:00:00Z"
         }
       ]
     },
@@ -488,6 +489,23 @@
       "name": "Eredivisie",
       "metric": "xg",
       "fixtures": [
+        {
+          "home_team": "Excelsior",
+          "away_team": "Telstar",
+          "date": "2026-11-28",
+          "home_goals": 1,
+          "away_goals": 0,
+          "home_xg": 1.92,
+          "away_xg": 0.67,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T15:30:00Z"
+        },
         {
           "home_team": "FC Groningen",
           "away_team": "Willem II",
@@ -504,23 +522,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-27T19:00:00Z"
-        },
-        {
-          "home_team": "SC Cambuur",
-          "away_team": "Sparta Rotterdam",
-          "date": "2026-11-28",
-          "home_goals": 2,
-          "away_goals": 2,
-          "home_xg": 2.21,
-          "away_xg": 1.64,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T20:00:00Z"
         },
         {
           "home_team": "PSV",
@@ -540,13 +541,13 @@
           "kickoff_at": "2026-11-28T17:45:00Z"
         },
         {
-          "home_team": "Excelsior",
-          "away_team": "Telstar",
+          "home_team": "SC Cambuur",
+          "away_team": "Sparta Rotterdam",
           "date": "2026-11-28",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 1.92,
-          "away_xg": 0.67,
+          "home_goals": 2,
+          "away_goals": 2,
+          "home_xg": 2.21,
+          "away_xg": 1.64,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -554,7 +555,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-28T15:30:00Z"
+          "kickoff_at": "2026-11-28T20:00:00Z"
         }
       ]
     },
@@ -622,23 +623,6 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Rosenborg",
-          "away_team": "Molde",
-          "date": "2026-11-28",
-          "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 3.48,
-          "away_xg": 0.7,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T17:00:00Z"
-        },
-        {
           "home_team": "Bod\u00f8 / Glimt",
           "away_team": "KFUM",
           "date": "2026-11-28",
@@ -654,6 +638,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T15:00:00Z"
+        },
+        {
+          "home_team": "Rosenborg",
+          "away_team": "Molde",
+          "date": "2026-11-28",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 3.48,
+          "away_xg": 0.7,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T17:00:00Z"
         }
       ]
     },
@@ -662,40 +663,6 @@
       "name": "Liga Portugal",
       "metric": "xg",
       "fixtures": [
-        {
-          "home_team": "Mar\u00edtimo",
-          "away_team": "Nacional",
-          "date": "2026-11-27",
-          "home_goals": 1,
-          "away_goals": 2,
-          "home_xg": 0.98,
-          "away_xg": 1.34,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-27T20:15:00Z"
-        },
-        {
-          "home_team": "Vit\u00f3ria Guimar\u00e3es",
-          "away_team": "Estrela Amadora",
-          "date": "2026-11-28",
-          "home_goals": 1,
-          "away_goals": 1,
-          "home_xg": 1.29,
-          "away_xg": 1.11,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T20:30:00Z"
-        },
         {
           "home_team": "Academico Viseu",
           "away_team": "Alverca",
@@ -712,6 +679,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T18:00:00Z"
+        },
+        {
+          "home_team": "Arouca",
+          "away_team": "Rio Ave",
+          "date": "2026-11-28",
+          "home_goals": 0,
+          "away_goals": 0,
+          "home_xg": 1.2,
+          "away_xg": 0.71,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T15:30:00Z"
+        },
+        {
+          "home_team": "Mar\u00edtimo",
+          "away_team": "Nacional",
+          "date": "2026-11-27",
+          "home_goals": 1,
+          "away_goals": 2,
+          "home_xg": 0.98,
+          "away_xg": 1.34,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-27T20:15:00Z"
         },
         {
           "home_team": "Moreirense",
@@ -731,13 +732,13 @@
           "kickoff_at": "2026-11-28T15:30:00Z"
         },
         {
-          "home_team": "Arouca",
-          "away_team": "Rio Ave",
+          "home_team": "Vit\u00f3ria Guimar\u00e3es",
+          "away_team": "Estrela Amadora",
           "date": "2026-11-28",
-          "home_goals": 0,
-          "away_goals": 0,
-          "home_xg": 1.2,
-          "away_xg": 0.71,
+          "home_goals": 1,
+          "away_goals": 1,
+          "home_xg": 1.29,
+          "away_xg": 1.11,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -745,7 +746,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-28T15:30:00Z"
+          "kickoff_at": "2026-11-28T20:30:00Z"
         }
       ]
     },
@@ -770,6 +771,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-26T15:05:00Z"
+        },
+        {
+          "home_team": "Al Ahli",
+          "away_team": "Al Taawoun",
+          "date": "2026-11-28",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 2.34,
+          "away_xg": 1.32,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T17:30:00Z"
+        },
+        {
+          "home_team": "Al Ettifaq",
+          "away_team": "Al Hilal",
+          "date": "2026-11-28",
+          "home_goals": 1,
+          "away_goals": 3,
+          "home_xg": 0.41,
+          "away_xg": 1.87,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T14:20:00Z"
         },
         {
           "home_team": "Al Faisaly",
@@ -804,6 +839,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-26T14:25:00Z"
+        },
+        {
+          "home_team": "Al Hazm",
+          "away_team": "Al Nassr",
+          "date": "2026-11-28",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 0.41,
+          "away_xg": 1.54,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T12:15:00Z"
         },
         {
           "home_team": "Al Ittihad",
@@ -855,57 +907,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-27T14:20:00Z"
-        },
-        {
-          "home_team": "Al Ahli",
-          "away_team": "Al Taawoun",
-          "date": "2026-11-28",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 2.34,
-          "away_xg": 1.32,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T17:30:00Z"
-        },
-        {
-          "home_team": "Al Ettifaq",
-          "away_team": "Al Hilal",
-          "date": "2026-11-28",
-          "home_goals": 1,
-          "away_goals": 3,
-          "home_xg": 0.41,
-          "away_xg": 1.87,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T14:20:00Z"
-        },
-        {
-          "home_team": "Al Hazm",
-          "away_team": "Al Nassr",
-          "date": "2026-11-28",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 0.41,
-          "away_xg": 1.54,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T12:15:00Z"
         }
       ]
     },
@@ -915,30 +916,13 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Motherwell",
-          "away_team": "Hibernian",
-          "date": "2026-11-28",
-          "home_goals": 3,
-          "away_goals": 0,
-          "home_xg": 0.96,
-          "away_xg": 1.07,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-28T17:45:00Z"
-        },
-        {
-          "home_team": "Rangers",
-          "away_team": "Falkirk",
+          "home_team": "Aberdeen",
+          "away_team": "Dundee",
           "date": "2026-11-28",
           "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 4.46,
-          "away_xg": 0.97,
+          "away_goals": 0,
+          "home_xg": 2.71,
+          "away_xg": 1.02,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -966,13 +950,30 @@
           "kickoff_at": "2026-11-28T15:00:00Z"
         },
         {
-          "home_team": "Aberdeen",
-          "away_team": "Dundee",
+          "home_team": "Motherwell",
+          "away_team": "Hibernian",
+          "date": "2026-11-28",
+          "home_goals": 3,
+          "away_goals": 0,
+          "home_xg": 0.96,
+          "away_xg": 1.07,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-28T17:45:00Z"
+        },
+        {
+          "home_team": "Rangers",
+          "away_team": "Falkirk",
           "date": "2026-11-28",
           "home_goals": 2,
-          "away_goals": 0,
-          "home_xg": 2.71,
-          "away_xg": 1.02,
+          "away_goals": 1,
+          "home_xg": 4.46,
+          "away_xg": 0.97,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -1024,23 +1025,6 @@
           "kickoff_at": "2026-11-27T17:00:00Z"
         },
         {
-          "home_team": "Rizespor",
-          "away_team": "Kas\u0131mpa\u015fa",
-          "date": "2026-11-27",
-          "home_goals": 3,
-          "away_goals": 2,
-          "home_xg": 2.21,
-          "away_xg": 0.98,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-11-27T17:00:00Z"
-        },
-        {
           "home_team": "Gaziantep F.K.",
           "away_team": "Amed SK",
           "date": "2026-11-28",
@@ -1056,6 +1040,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-11-28T16:00:00Z"
+        },
+        {
+          "home_team": "Rizespor",
+          "away_team": "Kas\u0131mpa\u015fa",
+          "date": "2026-11-27",
+          "home_goals": 3,
+          "away_goals": 2,
+          "home_xg": 2.21,
+          "away_xg": 0.98,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-11-27T17:00:00Z"
         },
         {
           "home_team": "Samsunspor",
@@ -1082,13 +1083,13 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "SJ Earthquakes",
-          "away_team": "Houston Dynamo",
-          "date": "2026-11-25",
+          "home_team": "Charlotte",
+          "away_team": "Chicago Fire",
+          "date": "2026-11-28",
           "home_goals": 2,
           "away_goals": 1,
-          "home_xg": 1.42,
-          "away_xg": 0.57,
+          "home_xg": 1.33,
+          "away_xg": 1.71,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -1096,23 +1097,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-25T03:00:00Z"
-        },
-        {
-          "home_team": "Los Angeles FC",
-          "away_team": "St. Louis City",
-          "date": "2026-11-29",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 1.11,
-          "away_xg": 0.03,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
+          "kickoff_at": "2026-11-28T17:30:00Z"
         },
         {
           "home_team": "Cincinnati",
@@ -1132,13 +1117,13 @@
           "kickoff_at": "2026-11-28T23:30:00Z"
         },
         {
-          "home_team": "Philadelphia Union",
-          "away_team": "New England",
+          "home_team": "Columbus Crew",
+          "away_team": "Inter Miami",
           "date": "2026-11-28",
           "home_goals": 1,
           "away_goals": 0,
-          "home_xg": 2.8,
-          "away_xg": 0.69,
+          "home_xg": 1.36,
+          "away_xg": 1.03,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -1146,7 +1131,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-28T21:30:00Z"
+          "kickoff_at": "2026-11-28T01:00:00Z"
         },
         {
           "home_team": "Houston Dynamo",
@@ -1166,13 +1151,29 @@
           "kickoff_at": "2026-11-28T19:30:00Z"
         },
         {
-          "home_team": "Charlotte",
-          "away_team": "Chicago Fire",
+          "home_team": "Los Angeles FC",
+          "away_team": "St. Louis City",
+          "date": "2026-11-29",
+          "home_goals": 1,
+          "away_goals": 0,
+          "home_xg": 1.11,
+          "away_xg": 0.03,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Philadelphia Union",
+          "away_team": "New England",
           "date": "2026-11-28",
-          "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 1.33,
-          "away_xg": 1.71,
+          "home_goals": 1,
+          "away_goals": 0,
+          "home_xg": 2.8,
+          "away_xg": 0.69,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -1180,7 +1181,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-28T17:30:00Z"
+          "kickoff_at": "2026-11-28T21:30:00Z"
         },
         {
           "home_team": "Real Salt Lake",
@@ -1200,13 +1201,13 @@
           "kickoff_at": "2026-11-28T03:00:00Z"
         },
         {
-          "home_team": "Columbus Crew",
-          "away_team": "Inter Miami",
-          "date": "2026-11-28",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 1.36,
-          "away_xg": 1.03,
+          "home_team": "SJ Earthquakes",
+          "away_team": "Houston Dynamo",
+          "date": "2026-11-25",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 1.42,
+          "away_xg": 0.57,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -1214,7 +1215,7 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-11-28T01:00:00Z"
+          "kickoff_at": "2026-11-25T03:00:00Z"
         }
       ]
     }
