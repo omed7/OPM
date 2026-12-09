@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "273dc3a",
-    "generated_at": "2026-12-09T01:13:19Z"
+    "version": "0e65c44",
+    "generated_at": "2026-12-09T20:31:49Z"
   },
   "leagues": [
     {
@@ -660,6 +660,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-06T15:45:00Z"
+        },
+        {
+          "home_team": "VVV-Venlo",
+          "away_team": "RKC Waalwijk",
+          "date": "2026-12-08",
+          "home_goals": 0,
+          "away_goals": 3,
+          "home_xg": 0.37,
+          "away_xg": 2.63,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-08T17:45:00Z"
         }
       ]
     },
