@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "8744aac",
-    "generated_at": "2026-12-11T07:30:52Z"
+    "version": "0df165c",
+    "generated_at": "2026-12-11T23:12:52Z"
   },
   "leagues": [
     {
@@ -78,6 +78,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-07T02:07:00Z"
+        },
+        {
+          "home_team": "Cruz Azul",
+          "away_team": "Guadalajara",
+          "date": "2026-12-11",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 1.82,
+          "away_xg": 1.16,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-11T02:00:00Z"
         }
       ]
     },
@@ -218,6 +235,73 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-07T13:40:00Z"
+        },
+        {
+          "home_team": "Al-Qadsiah",
+          "away_team": "Al Fateh",
+          "date": "2026-12-11",
+          "home_goals": 1,
+          "away_goals": 1,
+          "home_xg": 0.84,
+          "away_xg": 0.2,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Al Diraiyah FC",
+          "away_team": "Al-Fayha",
+          "date": "2026-12-10",
+          "home_goals": 1,
+          "away_goals": 1,
+          "home_xg": 1.39,
+          "away_xg": 1.0,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-10T17:30:00Z"
+        },
+        {
+          "home_team": "Al Faisaly",
+          "away_team": "Al Khaleej",
+          "date": "2026-12-10",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 1.32,
+          "away_xg": 2.41,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-10T14:45:00Z"
+        },
+        {
+          "home_team": "Abha",
+          "away_team": "Al Riyadh",
+          "date": "2026-12-10",
+          "home_goals": 0,
+          "away_goals": 0,
+          "home_xg": 1.82,
+          "away_xg": 0.23,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-10T12:30:00Z"
         }
       ]
     },
