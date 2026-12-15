@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "6fc4450",
-    "generated_at": "2026-12-15T01:19:17Z"
+    "version": "c20fcdf",
+    "generated_at": "2026-12-15T11:54:18Z"
   },
   "leagues": [
     {
@@ -812,6 +812,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "home_team": "FC Emmen",
+          "away_team": "Helmond Sport",
+          "date": "2026-12-14",
+          "home_goals": 2,
+          "away_goals": 3,
+          "home_xg": 2.05,
+          "away_xg": 2.64,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-14T19:00:00Z"
+        },
+        {
+          "home_team": "FC Volendam",
+          "away_team": "FC Eindhoven",
+          "date": "2026-12-14",
+          "home_goals": 4,
+          "away_goals": 0,
+          "home_xg": 3.75,
+          "away_xg": 0.76,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-14T19:00:00Z"
         }
       ]
     },
@@ -1090,6 +1124,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-13T18:00:00Z"
+        },
+        {
+          "home_team": "Benfica",
+          "away_team": "Sporting Braga",
+          "date": "2026-12-14",
+          "home_goals": 3,
+          "away_goals": 2,
+          "home_xg": 2.85,
+          "away_xg": 0.8,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-14T20:15:00Z"
         }
       ]
     },
@@ -1417,6 +1468,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-13T13:00:00Z"
+        },
+        {
+          "home_team": "Gaziantep F.K.",
+          "away_team": "Be\u015fikta\u015f",
+          "date": "2026-12-14",
+          "home_goals": 1,
+          "away_goals": 3,
+          "home_xg": 1.05,
+          "away_xg": 2.55,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-14T17:00:00Z"
         }
       ]
     },
