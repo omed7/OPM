@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "45d4fcc",
-    "generated_at": "2026-12-16T07:19:58Z"
+    "version": "68a8047",
+    "generated_at": "2026-12-16T17:00:23Z"
   },
   "leagues": [
     {
@@ -929,6 +929,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-12T12:40:00Z"
+        },
+        {
+          "home_team": "Al Ahli",
+          "away_team": "Al Ettifaq",
+          "date": "2026-12-15",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 4.37,
+          "away_xg": 0.35,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-15T17:00:00Z"
+        },
+        {
+          "home_team": "Al Hazm",
+          "away_team": "Al-Qadsiah",
+          "date": "2026-12-15",
+          "home_goals": 1,
+          "away_goals": 6,
+          "home_xg": 1.06,
+          "away_xg": 3.23,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-15T14:50:00Z"
         }
       ]
     },
