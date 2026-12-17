@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "7a0352e",
-    "generated_at": "2026-12-17T12:47:26Z"
+    "version": "ef95641",
+    "generated_at": "2026-12-17T19:36:22Z"
   },
   "leagues": [
     {
@@ -642,6 +642,57 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-15T14:50:00Z"
+        },
+        {
+          "home_team": "Al-Fayha",
+          "away_team": "Al Nassr",
+          "date": "2026-12-16",
+          "home_goals": 2,
+          "away_goals": 4,
+          "home_xg": 1.76,
+          "away_xg": 2.81,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-16T16:00:00Z"
+        },
+        {
+          "home_team": "Al Shabab",
+          "away_team": "NEOM SC",
+          "date": "2026-12-16",
+          "home_goals": 4,
+          "away_goals": 2,
+          "home_xg": 3.17,
+          "away_xg": 1.73,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-16T14:45:00Z"
+        },
+        {
+          "home_team": "Al Fateh",
+          "away_team": "Al Kholood",
+          "date": "2026-12-16",
+          "home_goals": 1,
+          "away_goals": 2,
+          "home_xg": 0.62,
+          "away_xg": 2.05,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-16T14:30:00Z"
         }
       ]
     },
