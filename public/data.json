@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "4bd2e70",
-    "generated_at": "2026-12-21T22:26:44Z"
+    "version": "5a0c54e",
+    "generated_at": "2026-12-22T13:49:54Z"
   },
   "leagues": [
     {
@@ -752,6 +752,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-20T20:30:00Z"
+        },
+        {
+          "home_team": "Famalic\u00e3o",
+          "away_team": "Porto",
+          "date": "2026-12-21",
+          "home_goals": 3,
+          "away_goals": 4,
+          "home_xg": 0.77,
+          "away_xg": 2.59,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-21T20:45:00Z"
+        },
+        {
+          "home_team": "Rio Ave",
+          "away_team": "Benfica",
+          "date": "2026-12-21",
+          "home_goals": 2,
+          "away_goals": 5,
+          "home_xg": 0.33,
+          "away_xg": 4.01,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-21T18:45:00Z"
         }
       ]
     },
@@ -760,23 +794,6 @@
       "name": "Pro League Saudi",
       "metric": "xg",
       "fixtures": [
-        {
-          "home_team": "Al Hilal",
-          "away_team": "Abha",
-          "date": "2026-12-17",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 3.56,
-          "away_xg": 0.24,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-17T16:00:00Z"
-        },
         {
           "home_team": "Al Khaleej",
           "away_team": "Al Diraiyah FC",
@@ -793,23 +810,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-18T13:00:00Z"
-        },
-        {
-          "home_team": "Al Riyadh",
-          "away_team": "Al Ittihad",
-          "date": "2026-12-17",
-          "home_goals": 0,
-          "away_goals": 2,
-          "home_xg": 0.2,
-          "away_xg": 0.96,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-17T14:45:00Z"
         },
         {
           "home_team": "Al Taawoun",
@@ -958,8 +958,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-18T17:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Be\u015fikta\u015f",
@@ -975,8 +974,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-20T16:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Galatasaray",
@@ -992,8 +990,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-19T16:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Gen\u00e7lerbirli\u011fi",
@@ -1009,8 +1006,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-20T10:30:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "\u0130stanbul Ba\u015fak\u015fehir",
@@ -1026,8 +1022,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-19T13:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Kas\u0131mpa\u015fa",
@@ -1043,8 +1038,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-18T17:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Konyaspor",
@@ -1060,8 +1054,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-19T10:30:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Samsunspor",
@@ -1077,8 +1070,23 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-20T13:00:00Z"
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Trabzonspor",
+          "away_team": "Kocaelispor",
+          "date": "2026-12-21",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 1.07,
+          "away_xg": 0.89,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
         }
       ]
     },
