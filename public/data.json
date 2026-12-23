@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "4451c07",
-    "generated_at": "2026-12-23T13:31:44Z"
+    "version": "d5aa115",
+    "generated_at": "2026-12-23T20:30:21Z"
   },
   "leagues": [
     {
@@ -595,23 +595,6 @@
           "kickoff_at": "2026-12-20T20:30:00Z"
         },
         {
-          "home_team": "Sporting CP",
-          "away_team": "Estoril",
-          "date": "2026-12-22",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 2.89,
-          "away_xg": 1.42,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-22T20:45:00Z"
-        },
-        {
           "home_team": "Sporting Braga",
           "away_team": "Academico Viseu",
           "date": "2026-12-22",
@@ -627,6 +610,23 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-22T18:45:00Z"
+        },
+        {
+          "home_team": "Sporting CP",
+          "away_team": "Estoril",
+          "date": "2026-12-22",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 2.89,
+          "away_xg": 1.42,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-22T20:45:00Z"
         }
       ]
     },
