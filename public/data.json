@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "6caf941",
-    "generated_at": "2026-12-25T20:27:46Z"
+    "version": "678dc04",
+    "generated_at": "2026-12-26T12:48:42Z"
   },
   "leagues": [
     {
@@ -40,40 +40,6 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Famalic\u00e3o",
-          "away_team": "Porto",
-          "date": "2026-12-21",
-          "home_goals": 3,
-          "away_goals": 4,
-          "home_xg": 0.77,
-          "away_xg": 2.59,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-21T20:45:00Z"
-        },
-        {
-          "home_team": "Rio Ave",
-          "away_team": "Benfica",
-          "date": "2026-12-21",
-          "home_goals": 2,
-          "away_goals": 5,
-          "home_xg": 0.33,
-          "away_xg": 4.01,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-21T18:45:00Z"
-        },
-        {
           "home_team": "Sporting Braga",
           "away_team": "Academico Viseu",
           "date": "2026-12-22",
@@ -106,70 +72,6 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-22T20:45:00Z"
-        }
-      ]
-    },
-    {
-      "id": "pro-league-saudi",
-      "name": "Pro League Saudi",
-      "metric": "xg",
-      "fixtures": [
-        {
-          "home_team": "Al Ittihad",
-          "away_team": "Al Shabab",
-          "date": "2026-12-21",
-          "home_goals": 4,
-          "away_goals": 4,
-          "home_xg": 1.58,
-          "away_xg": 3.44,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-21T17:00:00Z"
-        },
-        {
-          "home_team": "Al Riyadh",
-          "away_team": "Al Hilal",
-          "date": "2026-12-21",
-          "home_goals": 0,
-          "away_goals": 4,
-          "home_xg": 0.3,
-          "away_xg": 4.08,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-21T14:45:00Z"
-        }
-      ]
-    },
-    {
-      "id": "super-lig",
-      "name": "Super Lig",
-      "metric": "xg",
-      "fixtures": [
-        {
-          "home_team": "Trabzonspor",
-          "away_team": "Kocaelispor",
-          "date": "2026-12-21",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 1.07,
-          "away_xg": 0.89,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
         }
       ]
     }
