@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "941174f",
-    "generated_at": "2026-12-26T19:19:38Z"
+    "version": "185e547",
+    "generated_at": "2026-12-27T12:59:37Z"
   },
   "leagues": [
     {
@@ -35,18 +35,18 @@
       "fixtures": []
     },
     {
-      "id": "liga-portugal",
-      "name": "Liga Portugal",
+      "id": "pro-league-belgium",
+      "name": "Pro League",
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Sporting Braga",
-          "away_team": "Academico Viseu",
-          "date": "2026-12-22",
-          "home_goals": 3,
-          "away_goals": 2,
-          "home_xg": 3.71,
-          "away_xg": 1.01,
+          "home_team": "Standard Li\u00e8ge",
+          "away_team": "Union Saint-Gilloise",
+          "date": "2026-12-26",
+          "home_goals": 0,
+          "away_goals": 3,
+          "home_xg": 1.03,
+          "away_xg": 3.81,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -54,16 +54,16 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-12-22T18:45:00Z"
+          "kickoff_at": "2026-12-26T19:45:00Z"
         },
         {
-          "home_team": "Sporting CP",
-          "away_team": "Estoril",
-          "date": "2026-12-22",
-          "home_goals": 3,
+          "home_team": "La Louvi\u00e8re",
+          "away_team": "SK Beveren",
+          "date": "2026-12-26",
+          "home_goals": 0,
           "away_goals": 1,
-          "home_xg": 2.89,
-          "away_xg": 1.42,
+          "home_xg": 1.13,
+          "away_xg": 0.58,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -71,7 +71,150 @@
           "away_expected_goals": null,
           "combined_expected_goals": null,
           "status": "FINISHED",
-          "kickoff_at": "2026-12-22T20:45:00Z"
+          "kickoff_at": "2026-12-26T19:45:00Z"
+        },
+        {
+          "home_team": "OH Leuven",
+          "away_team": "Westerlo",
+          "date": "2026-12-26",
+          "home_goals": 0,
+          "away_goals": 0,
+          "home_xg": 0.94,
+          "away_xg": 0.79,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T17:15:00Z"
+        },
+        {
+          "home_team": "KV Kortrijk",
+          "away_team": "Cercle Brugge",
+          "date": "2026-12-26",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 0.39,
+          "away_xg": 0.96,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T15:00:00Z"
+        },
+        {
+          "home_team": "Club Brugge",
+          "away_team": "Sporting Charleroi",
+          "date": "2026-12-26",
+          "home_goals": 2,
+          "away_goals": 2,
+          "home_xg": 2.53,
+          "away_xg": 1.9,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T12:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "premiership",
+      "name": "Premiership",
+      "metric": "xg",
+      "fixtures": [
+        {
+          "home_team": "Kilmarnock",
+          "away_team": "Rangers",
+          "date": "2026-12-26",
+          "home_goals": 1,
+          "away_goals": 4,
+          "home_xg": 1.51,
+          "away_xg": 3.58,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T17:45:00Z"
+        },
+        {
+          "home_team": "St. Johnstone",
+          "away_team": "Aberdeen",
+          "date": "2026-12-26",
+          "home_goals": 2,
+          "away_goals": 3,
+          "home_xg": 2.19,
+          "away_xg": 1.28,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T15:00:00Z"
+        },
+        {
+          "home_team": "Celtic",
+          "away_team": "Motherwell",
+          "date": "2026-12-26",
+          "home_goals": 1,
+          "away_goals": 1,
+          "home_xg": 2.46,
+          "away_xg": 0.89,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T15:00:00Z"
+        },
+        {
+          "home_team": "Falkirk",
+          "away_team": "Dundee United",
+          "date": "2026-12-26",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 1.88,
+          "away_xg": 1.11,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T15:00:00Z"
+        },
+        {
+          "home_team": "Dundee",
+          "away_team": "St. Mirren",
+          "date": "2026-12-26",
+          "home_goals": 3,
+          "away_goals": 2,
+          "home_xg": 0.63,
+          "away_xg": 1.38,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-26T15:00:00Z"
         }
       ]
     }
