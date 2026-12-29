@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "24f8417",
-    "generated_at": "2026-12-29T14:52:33Z"
+    "version": "7f62368",
+    "generated_at": "2026-12-29T21:46:49Z"
   },
   "leagues": [
     {
@@ -191,40 +191,6 @@
       "metric": "xg",
       "fixtures": [
         {
-          "home_team": "Santa Clara",
-          "away_team": "Estrela Amadora",
-          "date": "2026-12-27",
-          "home_goals": 4,
-          "away_goals": 0,
-          "home_xg": 1.9,
-          "away_xg": 0.12,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-27T15:30:00Z"
-        },
-        {
-          "home_team": "Porto",
-          "away_team": "Nacional",
-          "date": "2026-12-28",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 1.28,
-          "away_xg": 0.49,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-28T20:45:00Z"
-        },
-        {
           "home_team": "Gil Vicente",
           "away_team": "Arouca",
           "date": "2026-12-28",
@@ -257,6 +223,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-28T18:00:00Z"
+        },
+        {
+          "home_team": "Porto",
+          "away_team": "Nacional",
+          "date": "2026-12-28",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 1.28,
+          "away_xg": 0.49,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-28T20:45:00Z"
+        },
+        {
+          "home_team": "Santa Clara",
+          "away_team": "Estrela Amadora",
+          "date": "2026-12-27",
+          "home_goals": 4,
+          "away_goals": 0,
+          "home_xg": 1.9,
+          "away_xg": 0.12,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-27T15:30:00Z"
         }
       ]
     },
