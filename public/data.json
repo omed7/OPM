@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "7f62368",
-    "generated_at": "2026-12-29T21:46:49Z"
+    "version": "ff83d8d",
+    "generated_at": "2026-12-30T13:59:58Z"
   },
   "leagues": [
     {
@@ -46,7 +46,7 @@
           "home_goals": 2,
           "away_goals": 2,
           "home_xg": 1.8,
-          "away_xg": 2.83,
+          "away_xg": 2.82,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -93,8 +93,8 @@
           "date": "2026-12-27",
           "home_goals": 3,
           "away_goals": 0,
-          "home_xg": 1.62,
-          "away_xg": 0.71,
+          "home_xg": 1.68,
+          "away_xg": 0.72,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -141,8 +141,8 @@
           "date": "2026-12-27",
           "home_goals": 2,
           "away_goals": 1,
-          "home_xg": 2.62,
-          "away_xg": 1.6,
+          "home_xg": 2.61,
+          "away_xg": 2.11,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -196,8 +196,8 @@
           "date": "2026-12-28",
           "home_goals": 1,
           "away_goals": 1,
-          "home_xg": 0.92,
-          "away_xg": 1.41,
+          "home_xg": 0.91,
+          "away_xg": 1.42,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -247,8 +247,8 @@
           "date": "2026-12-27",
           "home_goals": 4,
           "away_goals": 0,
-          "home_xg": 1.9,
-          "away_xg": 0.12,
+          "home_xg": 1.83,
+          "away_xg": 0.11,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -257,6 +257,40 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-27T15:30:00Z"
+        },
+        {
+          "home_team": "Benfica",
+          "away_team": "Sporting CP",
+          "date": "2026-12-29",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 2.72,
+          "away_xg": 1.0,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-29T20:45:00Z"
+        },
+        {
+          "home_team": "Casa Pia",
+          "away_team": "Famalic\u00e3o",
+          "date": "2026-12-29",
+          "home_goals": 2,
+          "away_goals": 2,
+          "home_xg": 1.45,
+          "away_xg": 1.39,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-29T18:45:00Z"
         }
       ]
     },
