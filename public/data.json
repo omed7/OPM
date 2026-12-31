@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "ef9b4f1",
-    "generated_at": "2026-12-31T14:15:23Z"
+    "version": "26f5897",
+    "generated_at": "2026-12-31T21:15:59Z"
   },
   "leagues": [
     {
@@ -145,6 +145,23 @@
           "kickoff_at": "2026-12-29T18:45:00Z"
         },
         {
+          "home_team": "Estoril",
+          "away_team": "Alverca",
+          "date": "2026-12-30",
+          "home_goals": 1,
+          "away_goals": 1,
+          "home_xg": 1.36,
+          "away_xg": 1.3,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-30T20:15:00Z"
+        },
+        {
           "home_team": "Gil Vicente",
           "away_team": "Arouca",
           "date": "2026-12-28",
@@ -211,23 +228,45 @@
           "combined_expected_goals": null,
           "status": "FINISHED",
           "kickoff_at": "2026-12-27T15:30:00Z"
-        },
+        }
+      ]
+    },
+    {
+      "id": "pro-league-saudi",
+      "name": "Pro League Saudi",
+      "metric": "xg",
+      "fixtures": [
         {
-          "home_team": "Estoril",
-          "away_team": "Alverca",
-          "date": "2026-12-30",
-          "home_goals": 1,
+          "home_team": "Al Kholood",
+          "away_team": "Al Hazm",
+          "date": "2026-12-31",
+          "home_goals": 0,
           "away_goals": 1,
-          "home_xg": 1.36,
-          "away_xg": 1.3,
+          "home_xg": 0.33,
+          "away_xg": 0.53,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T20:15:00Z"
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Al Ettifaq",
+          "away_team": "Al-Fayha",
+          "date": "2026-12-31",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 1.42,
+          "away_xg": 1.12,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
         }
       ]
     },
@@ -236,57 +275,6 @@
       "name": "Premiership",
       "metric": "xg",
       "fixtures": [
-        {
-          "home_team": "Hearts",
-          "away_team": "Hibernian",
-          "date": "2026-12-27",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 2.75,
-          "away_xg": 0.76,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-27T12:00:00Z"
-        },
-        {
-          "home_team": "Kilmarnock",
-          "away_team": "Falkirk",
-          "date": "2026-12-30",
-          "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 1.34,
-          "away_xg": 1.08,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
-        },
-        {
-          "home_team": "St. Johnstone",
-          "away_team": "Hearts",
-          "date": "2026-12-30",
-          "home_goals": 0,
-          "away_goals": 0,
-          "home_xg": 1.51,
-          "away_xg": 1.91,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
-        },
         {
           "home_team": "Aberdeen",
           "away_team": "Motherwell",
@@ -322,6 +310,57 @@
           "kickoff_at": "2026-12-30T19:45:00Z"
         },
         {
+          "home_team": "Hearts",
+          "away_team": "Hibernian",
+          "date": "2026-12-27",
+          "home_goals": 1,
+          "away_goals": 0,
+          "home_xg": 2.75,
+          "away_xg": 0.76,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-27T12:00:00Z"
+        },
+        {
+          "home_team": "Hibernian",
+          "away_team": "St. Mirren",
+          "date": "2026-12-30",
+          "home_goals": 1,
+          "away_goals": 0,
+          "home_xg": 0.66,
+          "away_xg": 1.6,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-30T19:45:00Z"
+        },
+        {
+          "home_team": "Kilmarnock",
+          "away_team": "Falkirk",
+          "date": "2026-12-30",
+          "home_goals": 2,
+          "away_goals": 1,
+          "home_xg": 1.34,
+          "away_xg": 1.08,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED",
+          "kickoff_at": "2026-12-30T19:45:00Z"
+        },
+        {
           "home_team": "Rangers",
           "away_team": "Dundee",
           "date": "2026-12-30",
@@ -339,13 +378,13 @@
           "kickoff_at": "2026-12-30T19:45:00Z"
         },
         {
-          "home_team": "Hibernian",
-          "away_team": "St. Mirren",
+          "home_team": "St. Johnstone",
+          "away_team": "Hearts",
           "date": "2026-12-30",
-          "home_goals": 1,
+          "home_goals": 0,
           "away_goals": 0,
-          "home_xg": 0.66,
-          "away_xg": 1.6,
+          "home_xg": 1.51,
+          "away_xg": 1.91,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
