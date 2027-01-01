@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "26f5897",
-    "generated_at": "2026-12-31T21:15:59Z"
+    "version": "dac1f09",
+    "generated_at": "2027-01-01T14:49:17Z"
   },
   "leagues": [
     {
@@ -35,77 +35,6 @@
       "fixtures": []
     },
     {
-      "id": "pro-league-belgium",
-      "name": "Pro League",
-      "metric": "xg",
-      "fixtures": [
-        {
-          "home_team": "Anderlecht",
-          "away_team": "Sint-Truiden",
-          "date": "2026-12-27",
-          "home_goals": 2,
-          "away_goals": 2,
-          "home_xg": 1.8,
-          "away_xg": 2.82,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
-        },
-        {
-          "home_team": "Genk",
-          "away_team": "Lommel SK",
-          "date": "2026-12-27",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 1.95,
-          "away_xg": 1.64,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
-        },
-        {
-          "home_team": "Gent",
-          "away_team": "Antwerp",
-          "date": "2026-12-27",
-          "home_goals": 3,
-          "away_goals": 0,
-          "home_xg": 1.68,
-          "away_xg": 0.72,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
-        },
-        {
-          "home_team": "Mechelen",
-          "away_team": "Zulte-Waregem",
-          "date": "2026-12-27",
-          "home_goals": 2,
-          "away_goals": 1,
-          "home_xg": 2.61,
-          "away_xg": 2.11,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED"
-        }
-      ]
-    },
-    {
       "id": "liga-portugal",
       "name": "Liga Portugal",
       "metric": "xg",
@@ -124,8 +53,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-29T20:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Casa Pia",
@@ -141,8 +69,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-29T18:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Estoril",
@@ -158,8 +85,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T20:15:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Gil Vicente",
@@ -167,83 +93,8 @@
           "date": "2026-12-28",
           "home_goals": 1,
           "away_goals": 1,
-          "home_xg": 0.91,
-          "away_xg": 1.42,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-28T18:45:00Z"
-        },
-        {
-          "home_team": "Mar\u00edtimo",
-          "away_team": "Sporting Braga",
-          "date": "2026-12-28",
-          "home_goals": 0,
-          "away_goals": 2,
-          "home_xg": 1.28,
-          "away_xg": 2.05,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-28T18:00:00Z"
-        },
-        {
-          "home_team": "Porto",
-          "away_team": "Nacional",
-          "date": "2026-12-28",
-          "home_goals": 3,
-          "away_goals": 1,
-          "home_xg": 1.23,
-          "away_xg": 0.51,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-28T20:45:00Z"
-        },
-        {
-          "home_team": "Santa Clara",
-          "away_team": "Estrela Amadora",
-          "date": "2026-12-27",
-          "home_goals": 4,
-          "away_goals": 0,
-          "home_xg": 1.83,
-          "away_xg": 0.11,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-27T15:30:00Z"
-        }
-      ]
-    },
-    {
-      "id": "pro-league-saudi",
-      "name": "Pro League Saudi",
-      "metric": "xg",
-      "fixtures": [
-        {
-          "home_team": "Al Kholood",
-          "away_team": "Al Hazm",
-          "date": "2026-12-31",
-          "home_goals": 0,
-          "away_goals": 1,
-          "home_xg": 0.33,
-          "away_xg": 0.53,
+          "home_xg": 0.92,
+          "away_xg": 1.41,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -253,6 +104,45 @@
           "status": "FINISHED"
         },
         {
+          "home_team": "Mar\u00edtimo",
+          "away_team": "Sporting Braga",
+          "date": "2026-12-28",
+          "home_goals": 0,
+          "away_goals": 2,
+          "home_xg": 1.3,
+          "away_xg": 2.04,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Porto",
+          "away_team": "Nacional",
+          "date": "2026-12-28",
+          "home_goals": 3,
+          "away_goals": 1,
+          "home_xg": 1.28,
+          "away_xg": 0.49,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
+        }
+      ]
+    },
+    {
+      "id": "pro-league-saudi",
+      "name": "Pro League Saudi",
+      "metric": "xg",
+      "fixtures": [
+        {
           "home_team": "Al Ettifaq",
           "away_team": "Al-Fayha",
           "date": "2026-12-31",
@@ -260,6 +150,22 @@
           "away_goals": 1,
           "home_xg": 1.42,
           "away_xg": 1.12,
+          "home_expected_xg": null,
+          "away_expected_xg": null,
+          "combined_expected_xg": null,
+          "home_expected_goals": null,
+          "away_expected_goals": null,
+          "combined_expected_goals": null,
+          "status": "FINISHED"
+        },
+        {
+          "home_team": "Al Kholood",
+          "away_team": "Al Hazm",
+          "date": "2026-12-31",
+          "home_goals": 0,
+          "away_goals": 1,
+          "home_xg": 0.33,
+          "away_xg": 0.53,
           "home_expected_xg": null,
           "away_expected_xg": null,
           "combined_expected_xg": null,
@@ -289,8 +195,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Dundee United",
@@ -306,25 +211,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
-        },
-        {
-          "home_team": "Hearts",
-          "away_team": "Hibernian",
-          "date": "2026-12-27",
-          "home_goals": 1,
-          "away_goals": 0,
-          "home_xg": 2.75,
-          "away_xg": 0.76,
-          "home_expected_xg": null,
-          "away_expected_xg": null,
-          "combined_expected_xg": null,
-          "home_expected_goals": null,
-          "away_expected_goals": null,
-          "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-27T12:00:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Hibernian",
@@ -340,8 +227,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Kilmarnock",
@@ -357,8 +243,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "Rangers",
@@ -374,8 +259,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
+          "status": "FINISHED"
         },
         {
           "home_team": "St. Johnstone",
@@ -391,8 +275,7 @@
           "home_expected_goals": null,
           "away_expected_goals": null,
           "combined_expected_goals": null,
-          "status": "FINISHED",
-          "kickoff_at": "2026-12-30T19:45:00Z"
+          "status": "FINISHED"
         }
       ]
     }
